@@ -51,7 +51,10 @@ The reference distribution is:
 
 **ARCH_1_0_MODEL_2026-12-18.zip**
 
-The SHA-256 hashes in the distribution manifest make it possible to identify the files belonging to this version.
+SHA-256:
+c02c36cd32aa911ed7cb1a26293effc3d286b442382f15001c536347837b7e6e
+
+The SHA-256 hash above uniquely identifies the distribution file belonging to this version.
 
 Any future version not expressly published under this license requires its own identification and license attribution.
 
