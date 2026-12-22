@@ -435,10 +435,19 @@ It is a starting point for experimentation, evaluation and further development â
 
 ---
 
-**Project:** ARCH
-**Reference documents:** ARCH 1.0 and selected ARCH 2.0 source material (documentation only; no ARCH 2.0 model release)
-**Repository:** ARCH_1_0
-**Model archive:** `ARCH_1_0_MODEL_2026-12-18.zip`
-**License ID:** ARCH-CCL-1.1 (Version 1.1)
-**License file:** `LICENCE_ARCH_1.0.md`
-**Rights holder:** M. Bensalem Nassim
+**Project:** 
+ARCH
+**Reference documents:** 
+ARCH 1.0 and selected ARCH 2.0 source material (documentation only; no ARCH 2.0 model release)
+**Repository:** 
+ARCH_1_0
+**Model archive:** 
+`ARCH_1_0_MODEL_2026-12-18.zip`
+**License ID:** 
+ARCH-CCL-1.1 (Version 1.1)
+**License file:** 
+`LICENCE_ARCH_1.0.md`
+**Rights holder:** 
+M. Bensalem Nassim
+**Licensing contact:** 
+nassimbensalem42@gmail.com
