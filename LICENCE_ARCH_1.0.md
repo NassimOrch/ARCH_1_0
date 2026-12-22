@@ -1,5 +1,13 @@
+
+
+
 # ARCH CONDITIONAL COMMERCIAL LICENSE
 ## ARCH-CCL-1.1 — VERSION 1.1
+
+**Repository license filename:** `LICENCE_ARCH_1.0.md`.
+The filename identifies the ARCH 1.0 repository file;
+the license identifier and version remain `ARCH-CCL-1.1`,
+Version 1.1. These are not interchangeable labels.
 
 Copyright (c) 2025-2026 Bensalem Nassim
 
@@ -63,7 +71,9 @@ or controls the necessary rights:
 
 - ARCH 1.0 architecture and formalisms;
 - ARCH 2.0 source-derived descriptions included
-  in the identified materials;
+  in the identified materials as documentation only;
+  this reference does not include a separate ARCH 2.0
+  model release;
 - HMCTC, HME, HLCTC and SHMEF mechanisms;
 - Dynamic DToken and dTokSpace;
 - SuperAttention and hierarchical mechanisms;
@@ -109,14 +119,31 @@ It does not create exclusive rights over:
 - public-domain information;
 - general technical knowledge.
 
-2.4. Excluded ACCE package
+2.4. Excluded ACCE package and embedded ARCH archive
 
-The separate ARCH 1.0 + ACCE package is governed
-by ARCH-ACCE-01 when used as the authorized
-combined package.
+The separate ARCH 1.0 + ACCE package distributed
+through the `ARCH_1_0_ACCE` repository is governed
+by ARCH-ACCE-01 for its integrated use, but only
+under an individualized agreement signed by both
+parties. ARCH-ACCE-01 is published as unsigned
+standard terms and is not itself a public grant.
 
-Standalone extraction and commercial exploitation
-of ARCH remain governed by this License.
+The exact standalone ARCH archive identified in
+Article 2.2 is also embedded byte-for-byte in the
+ARCH 1.0 + ACCE release at
+`docs/source_material/ARCH_1_0_MODEL_2026-12-18.zip`.
+Its SHA-256 remains the digest stated in Article 2.2.
+Mere inclusion or integrated execution of those ARCH
+components within the authorized combined package
+is governed by ARCH-ACCE-01, not by a second CCL grant.
+
+When original ARCH-only materials are extracted and
+exercised independently, without ACCE, this License
+governs that standalone use. The ACCE source code,
+ACCE-C, ACCE-D, the ACCE implementation kit and
+ACCE-dependent derivatives are not licensed by this
+CCL and remain subject to ARCH-ACCE-01 and its
+individualized-agreement requirement.
 
 ============================================================
 ARTICLE 3 — LEGAL NATURE
@@ -576,19 +603,30 @@ ARTICLE 14 — RELATIONSHIP WITH ARCH-ACCE-01
 
 14.1. Standalone ARCH
 
-Standalone commercial exploitation of ARCH
-is governed by ARCH-CCL-1.1.
+Standalone use of covered ARCH 1.0 materials,
+including non-commercial use and commercial
+exploitation, is governed by ARCH-CCL-1.1.
+This includes original ARCH-only materials extracted
+from the combined release and independently used
+without ACCE.
 
 14.2. Combined ARCH + ACCE
 
-Authorized use of the exact combined ARCH 1.0
-+ ACCE package is governed by ARCH-ACCE-01.
+Use of the exact integrated ARCH 1.0 + ACCE package
+is governed exclusively by ARCH-ACCE-01, but only
+when an individualized agreement incorporating its
+public standard terms has been signed by both parties.
+The unsigned publication of ARCH-ACCE-01 does not
+itself grant permission for combined-package use.
 
 14.3. No double licensing
 
-The same activity shall not simultaneously
-be treated as standalone ARCH exploitation
-and authorized combined-package exploitation.
+The same integrated act of operating, modifying
+or deploying the authorized combined package shall
+not simultaneously be treated as standalone ARCH
+exploitation under this License. Independent use
+of extracted ARCH-only materials is a separate
+activity governed by this License.
 
 14.4. Substance
 
@@ -607,10 +645,37 @@ components are covered by this License.
 
 14.6. ACCE
 
-Standalone exploitation of ACCE materials
-included in the combined package is governed
-by ARCH-ACCE-01 to the extent of the rights
-controlled by the Licensor.
+Standalone exploitation of ACCE materials included
+in the combined package, including ACCE-C, ACCE-D,
+the ACCE implementation kit and derivatives materially
+relying on ACCE, is governed by ARCH-ACCE-01 to the
+extent of rights controlled by the Licensor. Such
+exploitation is not authorized by this CCL and may
+begin only after the individualized ARCH-ACCE-01
+agreement has been signed by both parties.
+
+14.7. Independent commercial thresholds
+
+The commercial threshold under this License is based
+on the CCL Beneficiary Group's worldwide Global Group
+Revenue, including all of that Group's commercial
+activities, whether or not they use ARCH. The
+ARCH-ACCE-01 threshold is based only on Covered Revenue
+attributable to its Licensed Technology. The thresholds
+are separate, are not pooled or offset, and neither
+threshold authorizes activity governed by the other
+license.
+
+If the same Beneficiary Group separately exercises
+rights under both licenses, a receipt attributable to
+the combined ARCH 1.0 + ACCE package may also form part
+of this License's Global Group Revenue because this
+License measures the Group's revenue from all business
+activities. That receipt is reflected once in each
+distinct test, not counted twice within either test.
+This does not make combined-package activity subject
+to this CCL or permit one integrated act to be licensed
+or charged twice.
 
 ============================================================
 ARTICLE 15 — THIRD-PARTY RIGHTS AND EXCLUSIONS
