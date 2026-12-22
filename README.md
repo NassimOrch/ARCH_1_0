@@ -250,9 +250,16 @@ The supplied Windows scripts were not tested on a physical Windows machine durin
 
 ## 9. Releases and model distribution
 
-The official model archive will be distributed through the repository's **GitHub Releases**.
+The complete ARCH 1.0 standalone model is distributed
+through the official **GitHub Releases** of this repository.
 
-The model is not intended to be distributed as an untracked or unofficial copy of the source repository.
+The complete model archive is not necessarily included
+in the source-code repository itself.
+
+Users should consult the Releases section to find
+the downloadable model archive, including the trained
+model checkpoints, configuration files and associated
+research materials.
 
 Each official release should identify:
 
@@ -270,33 +277,93 @@ Its SHA-256 checksum is:
 
 `c02c36cd32aa911ed7cb1a26293effc3d286b442382f15001c536347837b7e6e`
 
-This checksum identifies the exact ZIP archive. Any modification to the archive changes its checksum.
+This checksum identifies the exact ZIP archive.
+Any modification to the archive changes its checksum.
 
 After extracting the archive, users can also run:
 
 `python scripts/verify_release.py`
 
-This checks the integrity of the delivered files against the included manifests.
+This checks the integrity of the delivered files
+against the included manifests.
+
+### Repository distinction
+
+This repository distributes the standalone ARCH 1.0
+architecture.
+
+It is separate from the `ARCH_1_0_ACCE` repository,
+which distributes the combined ARCH 1.0 + ACCE package.
+
+The two repositories have separate release archives
+and separate applicable licenses.
+
+For the combined ARCH 1.0 + ACCE model, consult
+the official GitHub Releases of the `ARCH_1_0_ACCE`
+repository.
 
 ---
 
 ## 10. License and commercial use
 
-The ARCH architecture, its original mechanisms and the covered software components are subject to the **ARCH Conditional Commercial License, version 1.0 (ARCH-CCL-1.0)**.
+The standalone ARCH 1.0 materials distributed through
+this repository are governed by:
 
-This is a source-available license. It is not an OSI-approved Open Source license.
+`ARCH-CCL-1.1`
 
-The license establishes the conditions under which the covered material may be accessed, studied, modified, redistributed and used commercially.
+The complete license text is provided in:
 
-In particular, it provides conditional commercial-use rights below the revenue threshold defined in the license.
+`licence_ARCH-CCL-1.1.md`
 
-Commercial use at or above that threshold requires a separate prior written agreement signed by the rights holder, **M. Bensalem Nassim**.
+This is a public source-available license.
+It is not an OSI-approved Open Source License.
 
-The license also defines exclusions for third-party material, datasets, external software, pretrained models and other material not owned or licensable by the rights holder.
+The license establishes the conditions under which
+the covered ARCH materials may be accessed, studied,
+modified, redistributed and commercially exploited.
 
-**The complete ARCH-CCL-1.0 license text is the authoritative reference.** Read it before using, modifying, redistributing or commercially exploiting any covered ARCH material.
+Free commercial exploitation is permitted only while
+the Beneficiary Group's worldwide Global Group Revenue
+remains strictly below USD 1,000,000 during every
+rolling twelve-month period.
 
-Access to the repository or model archive does not grant rights beyond those expressly provided by the license.
+At or above this threshold, free commercial authorization
+is suspended and a separate written commercial agreement
+is required.
+
+### Relationship with ARCH 1.0 + ACCE
+
+The combined ARCH 1.0 + ACCE package is distributed
+separately through the `ARCH_1_0_ACCE` repository.
+
+That repository is governed by its own license:
+
+`ARCH-ACCE-01`
+
+The complete terms of that license are provided
+in its own repository as:
+
+`licence_ARCH_1_0_ACCE.md`
+
+ARCH-ACCE-01 governs the combined ARCH 1.0 + ACCE
+package. ARCH-CCL-1.1 governs standalone ARCH 1.0
+exploitation.
+
+The existence of these two repositories does not
+merge their licenses or make them interchangeable.
+
+Standalone exploitation of ARCH components extracted
+from the combined package remains subject to
+ARCH-CCL-1.1, to the extent specified by the applicable
+license terms.
+
+Third-party software, libraries, datasets, pretrained
+models and other materials remain subject to their
+respective licenses and rights.
+
+Read the complete applicable license before using,
+modifying, redistributing or commercially exploiting
+any covered material.
 
 ---
 
@@ -332,9 +399,11 @@ It is a starting point for experimentation, evaluation and further development â
 
 ---
 
-**Project:** ARCH  
-**Architecture documents:** ARCH 1.0 / ARCH 2.0  
-**Model archive:** `ARCH_1_0_MODEL_2026-12-18.zip`  
-**License:** ARCH-CCL-1.0  
+**Project:** ARCH
+**Architecture documents:** ARCH 1.0 / ARCH 2.0
+**Repository:** ARCH_1_0
+**Model archive:** `ARCH_1_0_MODEL_2026-12-18.zip`
+**License:** ARCH-CCL-1.1
+**License file:** `licence_ARCH-CCL-1.1.md`
 **Rights holder:** M. Bensalem Nassim
 ```
