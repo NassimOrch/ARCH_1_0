@@ -1,6 +1,8 @@
+
+
+
 # ARCH_1_0
-```markdown
-# ARCH 1.0 / 2.0 — Research Model
+# ARCH 1.0 — Research Model
 
 **An experimental research implementation of the ARCH architecture.**
 
@@ -8,7 +10,7 @@ ARCH is an experimental AI architecture project exploring alternative ways to re
 
 The project investigates hierarchical representations, dynamic token structures, context-dependent attention, latent spaces, recursive resonance and geometric interactions between contextual elements.
 
-This repository documents and provides access to the software reference implementation of selected mechanisms described in the ARCH 1.0 and ARCH 2.0 architecture documents.
+This repository documents and provides access to the ARCH 1.0 software reference implementation. References to ARCH 2.0 identify source-derived architecture documentation included for context; this repository does not distribute a separate ARCH 2.0 model.
 
 > **Project status:** Experimental research prototype. Not production-ready.
 
@@ -311,9 +313,13 @@ this repository are governed by:
 
 `ARCH-CCL-1.1`
 
-The complete license text is provided in:
+The complete license text is provided in this repository as:
 
-`licence_ARCH-CCL-1.1.md`
+`LICENCE_ARCH_1.0.md`
+
+The filename is the repository filename. The legal
+license identifier remains `ARCH-CCL-1.1`, Version 1.1;
+it is not renamed to `ARCH-1.0`.
 
 This is a public source-available license.
 It is not an OSI-approved Open Source License.
@@ -323,7 +329,8 @@ the covered ARCH materials may be accessed, studied,
 modified, redistributed and commercially exploited.
 
 Free commercial exploitation is permitted only while
-the Beneficiary Group's worldwide Global Group Revenue
+the Beneficiary Group's worldwide Global Group Revenue,
+including commercial activities unrelated to ARCH,
 remains strictly below USD 1,000,000 during every
 rolling twelve-month period.
 
@@ -340,22 +347,51 @@ That repository is governed by its own license:
 
 `ARCH-ACCE-01`
 
-The complete terms of that license are provided
-in its own repository as:
+The complete public standard terms are provided
+in that separate repository as:
 
-`licence_ARCH_1_0_ACCE.md`
+`LICENCE_ARCH_1_0_ACCE.md`
 
-ARCH-ACCE-01 governs the combined ARCH 1.0 + ACCE
-package. ARCH-CCL-1.1 governs standalone ARCH 1.0
-exploitation.
+That document is unsigned standard terms, not a
+self-executing public license. An individualized
+agreement signed by both parties is required before
+any use requiring permission of the integrated package
+or ACCE materials, including non-commercial research.
 
-The existence of these two repositories does not
-merge their licenses or make them interchangeable.
+ARCH-CCL-1.1 governs standalone use of the covered
+ARCH 1.0 materials, including original ARCH-only
+materials extracted from the combined release and
+then exercised independently without ACCE.
 
-Standalone exploitation of ARCH components extracted
-from the combined package remains subject to
-ARCH-CCL-1.1, to the extent specified by the applicable
-license terms.
+ARCH-ACCE-01 governs use of the integrated ARCH 1.0
++ ACCE package and ACCE materials only after an
+individualized written agreement incorporating its
+public standard terms has been signed by both parties.
+The unsigned public document is not itself a public
+license grant; this requirement also applies to
+non-commercial and research use requiring permission.
+
+Ordinary operation, modification or deployment of the
+authorized combined package is governed by ARCH-ACCE-01
+alone. The CCL does not apply a second time merely
+because ARCH is integrated in that package. Extracted
+ARCH-only material independently used without ACCE is
+governed by ARCH-CCL-1.1. ACCE code, the ACCE kit and
+ACCE-dependent derivatives remain governed by
+ARCH-ACCE-01 and require the signed agreement.
+
+The two commercial thresholds are independent:
+ARCH-CCL-1.1 measures the CCL Beneficiary Group's
+worldwide Global Group Revenue from all business
+activities, including unrelated revenue; ARCH-ACCE-01
+measures Covered Revenue attributable to its Licensed
+Technology. If the same group separately exercises
+rights under both licenses, a receipt from the combined
+package may be included once in each distinct test
+because the CCL test is group-wide. It is not counted
+twice within either test. This does not make the
+integrated package CCL-licensed or permit double
+licensing or charging for the same integrated act.
 
 Third-party software, libraries, datasets, pretrained
 models and other materials remain subject to their
@@ -400,10 +436,9 @@ It is a starting point for experimentation, evaluation and further development �
 ---
 
 **Project:** ARCH
-**Architecture documents:** ARCH 1.0 / ARCH 2.0
+**Reference documents:** ARCH 1.0 and selected ARCH 2.0 source material (documentation only; no ARCH 2.0 model release)
 **Repository:** ARCH_1_0
 **Model archive:** `ARCH_1_0_MODEL_2026-12-18.zip`
-**License:** ARCH-CCL-1.1
-**License file:** `licence_ARCH-CCL-1.1.md`
+**License ID:** ARCH-CCL-1.1 (Version 1.1)
+**License file:** `LICENCE_ARCH_1.0.md`
 **Rights holder:** M. Bensalem Nassim
-```
