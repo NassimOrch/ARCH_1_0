@@ -757,13 +757,33 @@ rights in case of fraud, deliberate revenue
 concealment, unauthorized sublicensing or
 serious misuse.
 
-21.5. Non-commercial permissions remain
+21.5. CONTINUING SUSPENSION AFTER THRESHOLD BREACH
+
+Once the Commercial Threshold has been reached
+or exceeded during any Threshold Period,
+the free commercial authorization
+shall remain suspended.
+
+A subsequent decrease in Global Group Revenue,
+expiry of a financial year, restructuring, disposal
+of assets, change of ownership or reduction in
+commercial activity shall not automatically
+reinstate the free commercial authorization.
+
+Commercial exploitation may resume only
+under a new written agreement signed by
+both parties.
+
+No automatic reinstatement, grace period
+or retroactive authorization shall apply.
+
+21.6. Non-commercial permissions remain
 subject to the other provisions of this License.
 
-21.6. Upon termination, the Beneficiary shall
+21.7. Upon termination, the Beneficiary shall
 cease activities requiring the terminated rights.
 
-21.7. Previously accrued accounting obligations,
+21.8. Previously accrued accounting obligations,
 attribution, confidentiality and liability
 provisions survive as appropriate.
 
