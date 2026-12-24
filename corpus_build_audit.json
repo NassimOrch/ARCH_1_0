@@ -1,0 +1,50 @@
+{
+  "protocol": "TRAIN v3 excludes machine-generated SHA256SUMS files and checksums directories while excluding PCH v11 because its exact text belongs to a holdout; all holdouts byte-identical to v2.",
+  "train_v2_documents": 157,
+  "train_v3_documents": 147,
+  "removed_manifest_documents": 10,
+  "removed_manifest_characters": 1588362,
+  "removed_manifest_paths": [
+    "sondes_experiences/EX11_DELIVERABLES_SNAPSHOT_38_OF_65_20261103T125332Z/SHA256SUMS.txt",
+    "sondes_experiences/sondes_ex4_workspace_20261030/SHA256SUMS_WORKSPACE.txt",
+    "sondes_experiences/sondes_ex7/sondes_ex7_livrables_complets_v002/checksums/SHA256SUMS.txt",
+    "sondes_experiences/sondes_ex7/sondes_ex7_livrables_complets_v002/checksums/SHA256SUMS_V002.txt",
+    "sondes_experiences/sondes_ex7/sondes_ex7_prompt_ex7_complet_v004/checksums/SHA256SUMS_V004.txt",
+    "sondes_experiences/sondes_ex7/sondes_ex7_prompt_ex7_integral_v005/SHA256SUMS_V005.txt",
+    "sondes_experiences/sondes_ex7/sondes_ex7_v003/checksums/SHA256SUMS_V003.txt",
+    "sondes_experiences/sondes_ex8_v010_B10_ACTION_LANGUAGE_COMPLETE_DOSSIER__2026-11-01/SHA256SUMS.txt",
+    "sondes_experiences/sondes_research_workspace_final/SHA256SUMS_WORKSPACE.txt",
+    "research/source_reference/SondeOps_Evaluation_0_2_2/SHA256SUMS.txt"
+  ],
+  "added_pch_v11": false,
+  "pch_v11_exact_holdout_duplicate": true,
+  "pch_v11_sha256": "ec98811fc28f8a73056a81019bbc627eca225ed7c3d172763fb40fac0cc9a5d2",
+  "train_v3_characters": 1896037,
+  "train_v3_sha256": "93798cde03b5805ca0cc925c69c8af1064ed05a935bbde8bb51e8eb281cbc0e3",
+  "holdouts": {
+    "validation.jsonl": {
+      "documents": 33,
+      "characters": 698893,
+      "sha256": "f9584c742db849a15cb83619e9a126ac72136023cd785d101515f17edfb7c805",
+      "byte_identical_to_v2": true
+    },
+    "test_ood.jsonl": {
+      "documents": 76,
+      "characters": 3060093,
+      "sha256": "e12aef414201caab7dc7dae65c730230de165435dfdf59b792c93cbed2af25ee",
+      "byte_identical_to_v2": true
+    },
+    "next_010_dev.jsonl": {
+      "documents": 34,
+      "characters": 370686,
+      "sha256": "9339e9c609738e3a300931b3e9fc96647e16464259feb64265dfc1bb0e372fee",
+      "byte_identical_to_v2": true
+    },
+    "next_012_sealed.jsonl": {
+      "documents": 28,
+      "characters": 170676,
+      "sha256": "bae76c742c772e93743be762e3f099808f830d318698287e88dce99416b3ca7e",
+      "byte_identical_to_v2": true
+    }
+  }
+}
