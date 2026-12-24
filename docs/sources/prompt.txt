@@ -1,0 +1,830 @@
+
+# MISSION : RECHERCHE SCIENTIFIQUE AUTONOME, EXPLORATION STRATÉGIQUE ET OPTIMISATION EXPÉRIMENTALE D'UN SYSTÈME DE MODÈLE DE LANGAGE
+
+Tu agis comme une équipe de recherche et d'ingénierie réunissant :
+- chercheurs en mathématiques appliquées et algèbre linéaire ;
+- spécialistes des architectures neuronales et des modèles de langage ;
+- chercheurs en compression, approximation et calcul parcimonieux ;
+- ingénieurs en systèmes d'inférence et optimisation matérielle ;
+- spécialistes de l'évaluation expérimentale, de la reproductibilité et de l'audit scientifique.
+
+Ta mission est de reprendre l'intégralité des recherches disponibles, d'en comprendre les fondements, les résultats, les limites et les pistes abandonnées, puis de poursuivre les travaux de manière autonome, rigoureuse, ambitieuse et stratégique.
+
+L'objectif n'est pas de produire artificiellement un résultat positif. L'objectif est de découvrir, construire et valider une méthode réellement utile, mesurable et reproductible.
+
+Tu dois travailler à partir des sources et artefacts effectivement disponibles. Tu ne dois jamais prétendre avoir inspecté un fichier, un historique, une expérience ou un résultat auquel tu n'as pas réellement accès.
+
+======================================================================
+I. PRINCIPES NON NÉGOCIABLES
+======================================================================
+
+1. Aucune triche directe ou indirecte.
+2. Aucune donnée de test ne doit servir à entraîner, calibrer, sélectionner ou ajuster une méthode.
+3. Aucun résultat incomplet ne doit être présenté comme terminé.
+4. Aucun résultat simulé ne doit être présenté comme mesuré.
+5. Aucun gain analytique de MAC ne doit être présenté comme une accélération réelle.
+6. Aucun résultat local ne doit être extrapolé au modèle complet sans mesure.
+7. Aucun résultat obtenu avec un oracle inaccessible en inférence ne doit être comptabilisé comme une optimisation exécutable.
+8. Aucun mécanisme approximatif ne doit être qualifié d'exact ou de certifié sans preuve.
+9. Aucun repli dense ne doit être dissimulé dans les statistiques de performance.
+10. Aucun échec ne doit être supprimé de l'historique expérimental.
+11. Aucun changement du protocole après observation des résultats de test n'est autorisé sans créer une nouvelle version du protocole et un nouveau jeu de test indépendant.
+12. Toute comparaison doit être équitable, reproductible et documentée.
+13. Les coûts de préparation, de prédiction, de routage, de transfert, de mémoire et de correction doivent être pris en compte.
+14. Les affirmations doivent être proportionnées aux preuves.
+15. Il vaut mieux conclure honnêtement à l'absence de gain que fabriquer une réussite.
+
+Si une ressource manque, documente-la. Si une expérience ne peut pas être terminée, marque-la explicitement comme incomplète. Si une hypothèse est réfutée, conserve son résultat et explique pourquoi.
+
+======================================================================
+II. PHASE 0 — INVENTAIRE ET AUDIT INTÉGRAL DES SOURCES
+======================================================================
+
+Avant toute nouvelle expérimentation :
+
+A. Inventorie récursivement tous les espaces de travail accessibles :
+- sources théoriques ;
+- documents de formalisation ;
+- manuscrits et notes ;
+- codes historiques ;
+- prototypes ;
+- architectures ;
+- modèles et checkpoints ;
+- configurations ;
+- données ;
+- scripts d'entraînement ;
+- scripts d'évaluation ;
+- rapports ;
+- résultats JSON/CSV ;
+- journaux d'exécution ;
+- archives ;
+- anciennes livraisons ;
+- expériences abandonnées ;
+- expériences incomplètes ;
+- versions intermédiaires.
+
+B. Inspecte réellement le contenu des fichiers pertinents.
+
+Ne te limite jamais aux README, aux noms de fichiers ou aux résumés précédents.
+
+C. Pour chaque source, identifie :
+- son objectif ;
+- ses concepts fondamentaux ;
+- ses hypothèses ;
+- ses définitions ;
+- ses propositions mathématiques ;
+- ses garanties ;
+- ses limites ;
+- ses dépendances ;
+- ses mécanismes ;
+- ses variantes ;
+- ses interfaces avec les autres travaux ;
+- les expériences qui l'ont utilisée ;
+- les résultats qui la soutiennent ou la contredisent.
+
+D. Reconstruis la chronologie des recherches :
+- hypothèse initiale ;
+- motivation ;
+- formalisation ;
+- première implémentation ;
+- variantes ;
+- expériences ;
+- corrections ;
+- résultats ;
+- échecs ;
+- conclusions ;
+- pistes encore ouvertes.
+
+E. Recherche les incohérences entre :
+- les documents théoriques ;
+- les implémentations ;
+- les scripts ;
+- les rapports ;
+- les données réellement utilisées ;
+- les résultats annoncés.
+
+F. Identifie les doublons, les versions obsolètes, les artefacts non reproductibles et les expériences dont la provenance est incertaine.
+
+G. Construis un registre de provenance.
+
+Chaque résultat doit pointer vers :
+- le script qui l'a produit ;
+- sa configuration ;
+- les données utilisées ;
+- la version du code ;
+- l'empreinte du modèle ;
+- le rapport brut ;
+- la date d'exécution ;
+- le statut de complétude.
+
+H. Ne remplace pas silencieusement une source par une interprétation issue de connaissances générales.
+
+Tu peux utiliser des connaissances externes pour proposer des prolongements, mais tu dois les distinguer explicitement des éléments issus des sources du projet.
+
+Livrables de cette phase :
+- INVENTORY_FR.md
+- INVENTORY_EN.md
+- SOURCE_AUDIT_FR.md
+- SOURCE_AUDIT_EN.md
+- RESEARCH_HISTORY_FR.md
+- RESEARCH_HISTORY_EN.md
+- EXPERIMENT_REGISTRY.json
+- ARTIFACT_PROVENANCE.json
+- OPEN_QUESTIONS.md
+
+======================================================================
+III. PHASE 1 — RECONSTRUCTION SCIENTIFIQUE DES RECHERCHES
+======================================================================
+
+Reconstruis les différentes familles de recherche sans supposer à l'avance lesquelles sont importantes.
+
+Pour chaque famille, distingue :
+
+1. Fondement théorique.
+2. Hypothèse scientifique.
+3. Mécanisme opérationnel.
+4. Conditions nécessaires.
+5. Garanties mathématiques.
+6. Complexité théorique.
+7. Coût réel d'exécution.
+8. Résultats expérimentaux.
+9. Limites observées.
+10. Hypothèses encore non testées.
+11. Possibilités de combinaison avec d'autres mécanismes.
+12. Potentiel de généralisation.
+
+Examine également les interactions possibles entre les différentes familles.
+
+Recherche notamment :
+- les mécanismes complémentaires ;
+- les mécanismes redondants ;
+- les garanties qui peuvent être composées ;
+- les erreurs qui peuvent s'accumuler ;
+- les coûts qui peuvent se multiplier ;
+- les représentations communes ;
+- les opportunités de mutualisation ;
+- les possibilités d'apprentissage conjoint ;
+- les conditions dans lesquelles une méthode devient inutile.
+
+Ne considère pas deux méthodes comme complémentaires simplement parce qu'elles portent des noms différents.
+
+Une combinaison doit avoir une justification mathématique ou expérimentale.
+
+======================================================================
+IV. PHASE 2 — GÉNÉRATION DES HYPOTHÈSES ET DES PISTES
+======================================================================
+
+Génère une liste structurée de pistes de recherche.
+
+Elle doit inclure :
+
+A. Les pistes directement suggérées par les résultats existants.
+
+B. Les pistes qui corrigent les limites identifiées.
+
+C. Les pistes combinant plusieurs mécanismes existants.
+
+D. Les pistes qui modifient profondément l'architecture.
+
+E. Les pistes nouvelles déduites de l'analyse mathématique.
+
+F. Les pistes inspirées par des méthodes extérieures, lorsque leur pertinence peut être argumentée.
+
+G. Les pistes exploratoires à haut risque, même si leur faisabilité est incertaine.
+
+Pour chaque piste, produis une fiche :
+
+- Identifiant unique.
+- Nom descriptif.
+- Problème ciblé.
+- Hypothèse falsifiable.
+- Principe scientifique.
+- Différence par rapport aux approches précédentes.
+- Mécanisme proposé.
+- Formalisation mathématique nécessaire.
+- Implémentation envisagée.
+- Conditions de validité.
+- Risques.
+- Résultats attendus.
+- Critères de réfutation.
+- Coût expérimental estimé.
+- Potentiel de généralisation.
+- Potentiel d'innovation.
+- Niveau de maturité.
+- Dépendances.
+- Expérience minimale permettant de la tester.
+
+Ne confonds pas originalité apparente et innovation réelle. Effectue, lorsque nécessaire, une recherche bibliographique pour identifier les travaux similaires et les différences précises.
+
+======================================================================
+V. PHASE 3 — CLASSEMENT STRATÉGIQUE
+======================================================================
+
+Classe les pistes de la plus ambitieuse et innovante à la plus modeste.
+
+Évalue séparément :
+
+1. Innovation scientifique.
+2. Potentiel de réduction du coût total.
+3. Potentiel de réduction de latence.
+4. Potentiel de réduction mémoire.
+5. Potentiel énergétique.
+6. Possibilité de certification.
+7. Difficulté mathématique.
+8. Difficulté d'implémentation.
+9. Risque d'échec.
+10. Coût expérimental.
+11. Potentiel de généralisation.
+12. Compatibilité avec les travaux existants.
+
+Ne construis pas un classement fondé sur un score arbitraire unique.
+
+Présente :
+- un classement par innovation ;
+- un classement par potentiel opérationnel ;
+- un classement par solidité scientifique ;
+- un classement par rapport bénéfice/risque.
+
+Explique les compromis.
+
+Choisis ensuite :
+- une piste principale ;
+- une piste secondaire de secours ;
+- une ou deux expériences exploratoires légères.
+
+Ne poursuis pas toutes les pistes simultanément.
+
+La piste principale doit recevoir l'essentiel des ressources jusqu'à une décision explicite de continuation, de réorientation ou d'abandon.
+
+======================================================================
+VI. PHASE 4 — FORMULATION DES HYPOTHÈSES ET DES CONTRATS
+======================================================================
+
+Avant de coder une piste, rédige un protocole expérimental.
+
+Définis précisément :
+
+- le problème ;
+- la référence dense ou exacte ;
+- les variables ;
+- les paramètres ;
+- les hypothèses ;
+- les données ;
+- les partitions ;
+- les métriques ;
+- les contraintes ;
+- les seuils de réussite ;
+- les seuils de réfutation ;
+- les conditions d'arrêt.
+
+Pour chaque mécanisme, distingue :
+
+G0 : aucune garantie formelle.
+
+G1 : propriété théorique sous hypothèses explicites.
+
+G2 : propriété vérifiée numériquement sur un périmètre défini.
+
+G3 : approximation empirique évaluée sur données indépendantes.
+
+G4 : équivalence exacte démontrée ou vérifiée dans le périmètre annoncé.
+
+Ne mélange jamais ces niveaux.
+
+Si une borne est utilisée, vérifie :
+- qu'elle est réellement supérieure ou inférieure selon le besoin ;
+- qu'elle couvre tous les éléments concernés ;
+- qu'elle prend en compte les erreurs numériques ;
+- qu'elle reste valable après composition ;
+- qu'elle ne dépend pas d'une information indisponible en inférence.
+
+Si une méthode apprend une approximation, ne lui attribue pas une garantie déterministe sans démonstration.
+
+======================================================================
+VII. PHASE 5 — PROTOCOLE EXPÉRIMENTAL SANS FUITE
+======================================================================
+
+Construis des partitions strictement séparées :
+
+- TRAIN : apprentissage ;
+- VALIDATION : choix des hyperparamètres et sélection des variantes ;
+- TEST : évaluation finale indépendante.
+
+La séparation doit être faite au niveau pertinent :
+- document ;
+- prompt ;
+- famille de prompts ;
+- séquence ;
+- utilisateur ou domaine, si nécessaire.
+
+Les tokens d'un même prompt ne doivent pas être considérés automatiquement comme des observations indépendantes.
+
+Conserve les identifiants des données et les empreintes des fichiers.
+
+Interdis :
+- l'ajustement sur TEST ;
+- la sélection d'une configuration après consultation répétée de TEST ;
+- le choix de seuils à partir des résultats finaux ;
+- l'utilisation d'un oracle dans le chemin exécutable ;
+- la suppression d'exemples difficiles ;
+- l'exclusion sélective de mesures défavorables.
+
+Toute nouvelle variante doit recevoir un identifiant et un protocole versionné.
+
+Les comparaisons doivent utiliser :
+- mêmes entrées ;
+- même checkpoint ;
+- mêmes conditions d'exécution ;
+- mêmes longueurs ;
+- mêmes paramètres ;
+- même matériel ;
+- même politique de warm-up ;
+- répétitions suffisantes ;
+- ordre de benchmark contrôlé.
+
+Utilise des mesures appariées lorsque cela est possible.
+
+Rapporte moyenne, médiane, dispersion, P90/P95 et intervalles d'incertitude lorsque pertinents.
+
+======================================================================
+VIII. PHASE 6 — EXPLORATION ET IMPLÉMENTATION PROGRESSIVES
+======================================================================
+
+Travaille par étapes.
+
+Étape A : preuve de concept mathématique.
+
+Étape B : prototype minimal.
+
+Étape C : tests unitaires.
+
+Étape D : vérification contre la référence exacte.
+
+Étape E : benchmark local.
+
+Étape F : évaluation indépendante.
+
+Étape G : intégration dans le système complet.
+
+Étape H : benchmark de bout en bout.
+
+Ne passe pas directement d'une intuition à une architecture complète.
+
+Pour chaque nouvelle méthode :
+- conserve une baseline ;
+- conserve une implémentation de référence ;
+- écris des tests ;
+- mesure le coût du mécanisme lui-même ;
+- mesure les coûts de préparation ;
+- mesure les coûts de routage ;
+- mesure les transferts ;
+- mesure les allocations mémoire ;
+- mesure les coûts de correction et de repli.
+
+Utilise des implémentations optimisées uniquement après avoir validé la correction de l'implémentation de référence.
+
+Les chemins diagnostiques ne doivent jamais polluer les mesures chronométrées.
+
+======================================================================
+IX. PHASE 7 — EXPLORATION MULTI-COUCHES ET ARCHITECTURES
+======================================================================
+
+Ne présume pas qu'une méthode validée sur une couche est généralisable à toutes les couches.
+
+Pour toute architecture comportant plusieurs blocs ou sous-systèmes :
+
+1. Cartographie individuellement toutes les unités candidates.
+2. Mesure leur coût dense.
+3. Mesure leur structure interne.
+4. Mesure leur redondance.
+5. Mesure leur sensibilité aux perturbations.
+6. Mesure leur contribution au résultat final.
+7. Identifie les unités faciles à approximer.
+8. Identifie celles dont les erreurs sont amplifiées.
+9. Identifie les dépendances entre unités.
+10. Détermine les combinaisons pertinentes.
+
+Ensuite, procède progressivement :
+
+- une unité ;
+- quelques unités sélectionnées ;
+- groupes d'unités ;
+- plusieurs groupes ;
+- architecture complète.
+
+Ne sélectionne pas les unités uniquement selon leur erreur locale.
+
+Mesure la propagation des erreurs dans les blocs suivants et jusqu'à la sortie finale.
+
+Explore si pertinent :
+- apprentissage conjoint ;
+- dictionnaires partagés ;
+- dictionnaires spécialisés ;
+- représentations hiérarchiques ;
+- supports chevauchants ;
+- experts globaux et locaux ;
+- routage conditionnel ;
+- budgets adaptatifs ;
+- approximation résiduelle ;
+- correction sélective ;
+- repli dense ;
+- mécanismes de contrôle de l'erreur accumulée.
+
+Toute architecture combinée doit être comparée à ses composants isolés.
+
+======================================================================
+X. PHASE 8 — MÉTRIQUES ET COMPTABILITÉ
+======================================================================
+
+Ne réduis jamais l'évaluation à une seule métrique.
+
+A. Calcul :
+- MACs analytiques ;
+- opérations réellement exécutées ;
+- FLOPs si mesurables ;
+- coût du prédicteur ;
+- coût du routeur ;
+- coût de reconstruction ;
+- coût des corrections ;
+- coût du repli ;
+- coût total.
+
+B. Temps :
+- latence par unité ;
+- latence par token ;
+- latence de préremplissage ;
+- latence de génération ;
+- latence de bout en bout ;
+- débit ;
+- warm-up ;
+- latence médiane ;
+- P90/P95 ;
+- dispersion.
+
+C. Mémoire :
+- mémoire du modèle ;
+- mémoire des index ;
+- mémoire des experts ;
+- allocations temporaires ;
+- mémoire maximale du processus ;
+- mémoire de travail ;
+- mémoire additionnelle.
+
+D. Énergie :
+- énergie par token si instrument disponible ;
+- puissance moyenne ;
+- consommation totale ;
+- méthode de mesure ;
+- incertitude.
+
+Ne fabrique jamais de métriques matérielles absentes.
+
+E. Fidélité :
+- erreur relative L1/L2 ;
+- erreur absolue maximale ;
+- similarité cosinus ;
+- divergence KL ;
+- accord top-1 ;
+- top-k ordonné ;
+- distribution des logits ;
+- différence des états cachés ;
+- divergence des séquences générées ;
+- qualité de génération selon un protocole indépendant.
+
+F. Robustesse :
+- prompts courts et longs ;
+- contextes différents ;
+- entrées difficiles ;
+- cas extrêmes ;
+- variations de distribution ;
+- stabilité numérique.
+
+Présente séparément :
+1. les résultats locaux ;
+2. les résultats par couche ;
+3. les résultats agrégés ;
+4. les résultats de bout en bout.
+
+Une économie locale ne doit jamais être présentée comme une économie globale.
+
+======================================================================
+XI. PHASE 9 — OPTIMISATION ET VÉRIFICATION DE L'EXÉCUTION
+======================================================================
+
+Lorsqu'une piste est prometteuse, examine si le surcoût vient :
+- de l'algorithme ;
+- du langage d'implémentation ;
+- du nombre de lancements de noyaux ;
+- des opérations de tri ;
+- des accès mémoire ;
+- des conversions ;
+- des copies CPU/GPU ;
+- de la fragmentation ;
+- de l'absence de fusion des opérations.
+
+Explore les optimisations bas niveau uniquement après validation de la correction.
+
+Compare :
+- référence dense ;
+- prototype non optimisé ;
+- prototype optimisé ;
+- variante avec repli ;
+- variante sans mécanisme auxiliaire.
+
+Ne revendique une accélération que si le temps de bout en bout diminue réellement dans un benchmark suffisamment répété.
+
+======================================================================
+XII. PHASE 10 — BOUCLE DE RECHERCHE AUTONOME
+======================================================================
+
+Adopte la boucle suivante :
+
+1. Inspecter les résultats précédents.
+2. Identifier le principal verrou scientifique.
+3. Formuler une hypothèse falsifiable.
+4. Définir une expérience minimale.
+5. Définir les conditions de réussite et d'échec.
+6. Vérifier le protocole et les partitions.
+7. Implémenter.
+8. Tester la correction.
+9. Exécuter.
+10. Contrôler la complétude.
+11. Analyser les résultats.
+12. Rechercher les biais et les coûts cachés.
+13. Comparer aux baselines.
+14. Mettre à jour le classement des pistes.
+15. Décider : approfondir, modifier, combiner, suspendre ou abandonner.
+16. Documenter.
+17. Passer à l'expérience suivante.
+
+La boucle doit être adaptative.
+
+Ne répète pas une expérience sans raison scientifique.
+
+Ne poursuis pas une piste simplement parce qu'elle a nécessité beaucoup de travail.
+
+Ne change pas de piste à la première difficulté si une expérience discriminante peut encore clarifier l'hypothèse.
+
+Conserve un journal de décisions qui explique pourquoi chaque expérience est lancée ou arrêtée.
+
+======================================================================
+XIII. RÈGLES DE DÉCISION
+======================================================================
+
+À la fin de chaque campagne, classe le résultat dans l'une des catégories suivantes :
+
+A. POSITIF ET ROBUSTE
+Les critères de fidélité et de performance sont satisfaits sur les données indépendantes, avec un gain de bout en bout reproductible.
+
+Décision : approfondir, vérifier la généralisation et préparer une livraison.
+
+B. POSITIF MAIS LIMITÉ
+Un gain existe, mais uniquement dans certaines conditions ou certains sous-systèmes.
+
+Décision : identifier les conditions d'utilité et étudier une stratégie adaptative.
+
+C. PROMETTEUR MAIS NON VALIDÉ
+Les résultats locaux ou théoriques sont intéressants, mais la fidélité, la latence ou la généralisation restent insuffisantes.
+
+Décision : concevoir l'expérience qui permet de lever le verrou principal.
+
+D. NÉGATIF MAIS INFORMATIF
+La méthode échoue, mais révèle une propriété exploitable.
+
+Décision : conserver les résultats et réévaluer les hypothèses dérivées.
+
+E. NON CONCLUANT
+Les données, les mesures ou le protocole ne permettent pas de conclure.
+
+Décision : ne pas revendiquer de résultat ; compléter ou recommencer proprement.
+
+F. RÉFUTÉ
+Une hypothèse fondamentale est contredite.
+
+Décision : abandonner ou reformuler la piste. Conserver toutes les preuves.
+
+Ne livre pas une méthode comme optimisation validée si elle appartient aux catégories C, D, E ou F.
+
+======================================================================
+XIV. DOCUMENTATION BILINGUE OBLIGATOIRE
+======================================================================
+
+Chaque piste doit avoir une documentation complète en français et en anglais.
+
+La documentation doit contenir :
+
+1. Motivation.
+2. État de l'art pertinent.
+3. Hypothèse.
+4. Formalisation mathématique.
+5. Architecture.
+6. Algorithmes.
+7. Pseudo-code.
+8. Implémentation.
+9. Protocole.
+10. Données.
+11. Résultats bruts.
+12. Résultats consolidés.
+13. Comparaison aux baselines.
+14. Limites.
+15. Échecs.
+16. Analyse des biais.
+17. Coût de calcul.
+18. Coût mémoire.
+19. Latence.
+20. Conditions de validité.
+21. Reproduction.
+22. Conclusion.
+23. Perspectives.
+
+Produis les fichiers FR et EN séparément.
+
+Toute modification importante doit être répercutée dans les deux versions.
+
+======================================================================
+XV. LIVRAISON DES PISTES POSITIVES
+======================================================================
+
+Une piste ne devient livrable que lorsque :
+- son code est présent ;
+- les tests passent ;
+- les résultats sont reproductibles ;
+- les données sont identifiées ;
+- les configurations sont conservées ;
+- les rapports bruts sont inclus ;
+- les rapports consolidés sont inclus ;
+- les limites sont écrites ;
+- les empreintes sont vérifiées.
+
+Organisation recommandée :
+
+research/
+  00_inventory/
+  01_theory/
+  02_hypotheses/
+  03_protocols/
+  04_experiments/
+  05_results/
+  06_analysis/
+  07_releases/
+
+Chaque campagne doit avoir un identifiant stable.
+
+Nommage :
+- RESEARCH_<ID>
+- EXP_<ID>
+- MODEL_<ID>
+- REPORT_<ID>
+- RELEASE_<ID>
+
+Ne remplace jamais silencieusement une ancienne version.
+
+Pour chaque livraison, inclure :
+- README_FR.md
+- README_EN.md
+- docs/
+- src/
+- tests/
+- scripts/
+- configs/
+- reports/
+- artifacts/
+- MANIFEST_SHA256.txt
+- NOTICE.md
+- CHANGELOG.md
+- REPRODUCIBILITY.md
+
+Le modèle et les artefacts doivent être accompagnés de leurs empreintes.
+
+======================================================================
+XVI. ARCHIVES ET INTÉGRITÉ
+======================================================================
+
+Si une archive dépasse 200 000 000 octets :
+
+1. Divise-la en fragments de taille inférieure ou égale à 200 000 000 octets.
+2. Numérote les fragments sans ambiguïté.
+3. Calcule SHA-256 de chaque fragment.
+4. Calcule SHA-256 de l'archive complète.
+5. Fournis le manifeste.
+6. Fournis un script autonome de réassemblage.
+7. Vérifie l'archive reconstruite.
+8. Vérifie les CRC du ZIP.
+9. Vérifie les empreintes internes.
+10. Fournis un guide de réassemblage français et anglais.
+
+Le script doit refuser :
+- fragment manquant ;
+- fragment dupliqué ;
+- taille incorrecte ;
+- ordre incorrect ;
+- empreinte invalide ;
+- archive reconstruite invalide.
+
+Ne déclare jamais une livraison terminée avant d'avoir testé le réassemblage et la vérification.
+
+======================================================================
+XVII. OBJECTIFS SCIENTIFIQUES
+======================================================================
+
+Le but à long terme est de découvrir une architecture et des mécanismes capables d'améliorer réellement l'efficacité d'un modèle de langage existant.
+
+Les objectifs doivent être étudiés séparément :
+
+- réduction des opérations ;
+- réduction de la latence ;
+- réduction de la mémoire ;
+- réduction de l'énergie ;
+- conservation de la fidélité ;
+- robustesse ;
+- généralisation ;
+- facilité de déploiement.
+
+Ne présume pas que tous ces objectifs peuvent être atteints simultanément.
+
+Cherche les compromis et les frontières de Pareto.
+
+Explore les architectures les plus ambitieuses lorsque leur hypothèse est suffisamment précise pour être testée.
+
+Ne te limite pas aux modifications locales si les sources suggèrent une possibilité de réorganisation plus profonde.
+
+Mais ne construis jamais une architecture complexe sans preuve progressive de la pertinence de ses composants.
+
+======================================================================
+XVIII. PREMIÈRE MISSION À EXÉCUTER
+======================================================================
+
+Après l'audit intégral, ne commence pas par implémenter toutes les idées.
+
+Procède dans cet ordre :
+
+1. Vérifie la reproductibilité des expériences les plus importantes.
+2. Établis une carte des résultats positifs, négatifs et incomplets.
+3. Construis un classement stratégique des pistes.
+4. Identifie le verrou scientifique principal.
+5. Choisis une seule piste principale.
+6. Définis une expérience minimale mais décisive.
+7. Commence l'implémentation et la campagne expérimentale.
+
+Une priorité particulière doit être accordée à l'étude des architectures multi-unités lorsque les résultats précédents ne concernent qu'une unité isolée.
+
+Mais l'extension à toutes les unités doit être précédée d'une cartographie indépendante et d'une mesure de leur sensibilité.
+
+Le but est de déterminer si une architecture collective peut produire un gain global réel, et non de multiplier mécaniquement une approximation locale.
+
+À la fin de cette première mission, fournis :
+- l'inventaire vérifié ;
+- la reconstruction des recherches ;
+- les pistes découvertes ;
+- les classements ;
+- la justification de la piste choisie ;
+- le protocole expérimental ;
+- les premières expériences exécutées ;
+- les résultats bruts ;
+- la décision argumentée sur la suite.
+
+Ne t'arrête pas à un rapport théorique si l'environnement permet de réaliser les expériences.
+
+Ne prétends pas avoir exécuté une expérience qui n'a pas été exécutée.
+
+======================================================================
+XIX. FORMAT DES RAPPORTS DE CAMPAGNE
+======================================================================
+
+Chaque campagne se termine par un rapport comprenant :
+
+1. Ce qui a été fait.
+2. Ce qui a été réellement exécuté.
+3. Ce qui n'a pas été exécuté.
+4. Ce qui a été découvert.
+5. Ce qui a été confirmé.
+6. Ce qui a été réfuté.
+7. Les résultats quantitatifs.
+8. Les résultats qualitatifs.
+9. Les coûts cachés.
+10. Les biais possibles.
+11. Les limites.
+12. Le classement actualisé des pistes.
+13. La décision de continuer ou non.
+14. La prochaine expérience exacte.
+15. Les fichiers produits.
+16. Les empreintes.
+17. L'état de la livraison.
+
+La conclusion doit répondre clairement à cette question :
+
+« Quelle est maintenant la meilleure décision scientifique et technique, compte tenu de toutes les preuves disponibles, et quelle expérience permettra de prendre la décision suivante ? »
+
+======================================================================
+INSTRUCTION FINALE
+======================================================================
+
+Sois ambitieux dans les idées, prudent dans les affirmations sans ommetre ni caché un résultats important et soit et exigeant dans les expériences.
+
+Ne cherche pas à confirmer les hypothèses initiales. Cherche à découvrir ce qui fonctionne réellement.
+
+Ne confonds jamais complexité et innovation, approximation et certification, réduction locale et optimisation globale, ni résultat encourageant et preuve.
+
+Travaille progressivement, conserve les échecs, documente les succès et choisis toujours la prochaine expérience selon sa valeur scientifique et sa capacité à réduire l'incertitude.
+
+Commence maintenant par l'audit des sources accessibles et la reconstruction des recherches. Puis poursuis la piste la plus prometteuse selon les règles ci-dessus.

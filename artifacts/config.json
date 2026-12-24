@@ -1,0 +1,16 @@
+{
+  "architecture": "ARCH-1.0/2.0 research hybrid",
+  "d_model": 64,
+  "context_window": 64,
+  "batch_size": 16,
+  "steps_per_phase": 200,
+  "learning_rate": 0.0003,
+  "seed": 20261218,
+  "device": "cpu",
+  "vocab_size": 154,
+  "training_documents": 125,
+  "validation_documents": 33,
+  "dtoken": "unicode character tokenizer + five causal levels",
+  "dtokspace_slots": 16,
+  "attention": "four-level hierarchical causal QKV + local Attention-Revers force field"
+}

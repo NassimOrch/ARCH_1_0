@@ -1,0 +1,352 @@
+{
+  "release": "ARCH_1_0_MODEL research prototype",
+  "version": "0.1.0",
+  "created": "2026-12-18",
+  "files": [
+    ".gitignore",
+    "README_EN.md",
+    "README_FR.md",
+    "artifacts/arch_model.pt",
+    "artifacts/config.json",
+    "artifacts/phase_1.pt",
+    "artifacts/phase_2.pt",
+    "artifacts/phase_3.pt",
+    "artifacts/tokenizer.json",
+    "chat_app.py",
+    "data/holdout_internal.jsonl",
+    "data/source_train.jsonl",
+    "data/source_validation.jsonl",
+    "data/splits.json",
+    "data/train.jsonl",
+    "data/validation.jsonl",
+    "docs/ARCHITECTURE_OVERVIEW_EN.md",
+    "docs/ARCHITECTURE_OVERVIEW_FR.md",
+    "docs/EXPERIMENT_REPORT_EN.md",
+    "docs/EXPERIMENT_REPORT_FR.md",
+    "docs/IMPLEMENTATION_MATRIX_EN.md",
+    "docs/IMPLEMENTATION_MATRIX_FR.md",
+    "docs/RELEASE_NOTES_FR_EN.md",
+    "docs/sources/Arch_1_0.tex",
+    "docs/sources/Arch_2_0.tex",
+    "docs/sources/DATASET_AUDIT_FR_EN.md",
+    "docs/sources/corpus_build_audit.json",
+    "docs/sources/prompt.txt",
+    "evaluate_holdout.bat",
+    "logs/nucleus6_chat_audit.jsonl",
+    "reassemble_parts.bat",
+    "reports/chat_interface_smoke.json",
+    "reports/data_integrity.json",
+    "reports/environment.json",
+    "reports/generation_review.jsonl",
+    "reports/generation_review.txt",
+    "reports/holdout_metrics.json",
+    "reports/train_history.json",
+    "requirements.txt",
+    "run_tests.bat",
+    "scripts/evaluate_holdout.py",
+    "scripts/reassemble_release.py",
+    "scripts/split_release.py",
+    "scripts/train.py",
+    "scripts/verify_release.py",
+    "setup_windows.bat",
+    "source_provenance.json",
+    "src/arch/__init__.py",
+    "src/arch/cordes.py",
+    "src/arch/dtokspace.py",
+    "src/arch/model.py",
+    "src/arch/safety.py",
+    "src/arch/tokenizer.py",
+    "start_chat.bat",
+    "tests/test_core.py",
+    "train_model.bat",
+    "verify_release.bat"
+  ],
+  "file_records": [
+    {
+      "path": ".gitignore",
+      "bytes": 47,
+      "sha256": "04a3156ea7c43273faaad1d6d48a538156b310966b6a649be0dbd6323490876d"
+    },
+    {
+      "path": "README_EN.md",
+      "bytes": 5848,
+      "sha256": "f48490f2b39150a1dfb729e6c5d9921ee2c367599d5f288ec9a310be1e747d90"
+    },
+    {
+      "path": "README_FR.md",
+      "bytes": 6662,
+      "sha256": "9a80a0e04bc74d13fcfd5d14670b9ca8069e7999cb7f82f6b60489ea05dcc5c7"
+    },
+    {
+      "path": "artifacts/arch_model.pt",
+      "bytes": 645301,
+      "sha256": "76cbf7d716cc20b3484820240643c328a7aab9a236d63160db1ca43ce46e740d"
+    },
+    {
+      "path": "artifacts/config.json",
+      "bytes": 464,
+      "sha256": "9b492908d3a35a1afb093071a3c1ee4513fd782a72b23a8a17ac623e24603b55"
+    },
+    {
+      "path": "artifacts/phase_1.pt",
+      "bytes": 640512,
+      "sha256": "7cbc45e99f85f2300799548a288b6f5ef56abe4ed3245c58a17f2cbe1b838113"
+    },
+    {
+      "path": "artifacts/phase_2.pt",
+      "bytes": 640512,
+      "sha256": "77740acfbba566076d326a893360332a61db3bc62dd7383f2d61c53275bb9d56"
+    },
+    {
+      "path": "artifacts/phase_3.pt",
+      "bytes": 640512,
+      "sha256": "ec039dbc1d5971ba520b0fcc76ef6d183227274a8e72515e1062e770a557f54b"
+    },
+    {
+      "path": "artifacts/tokenizer.json",
+      "bytes": 1596,
+      "sha256": "eeb1360d5d941e520f21eeab9912d5b452b869da1cbe9d0d2cddbb4af18b7d80"
+    },
+    {
+      "path": "chat_app.py",
+      "bytes": 3164,
+      "sha256": "a19703670d44f57516bef3b4c32a1605b95a50b0b6b80089d8f0c6510cf8ec9b"
+    },
+    {
+      "path": "data/holdout_internal.jsonl",
+      "bytes": 409932,
+      "sha256": "a2fcb96581c9a39dbe302f88705f0bca6e0e41cf92d8acb140d1706ab71f2624"
+    },
+    {
+      "path": "data/source_train.jsonl",
+      "bytes": 2036100,
+      "sha256": "93798cde03b5805ca0cc925c69c8af1064ed05a935bbde8bb51e8eb281cbc0e3"
+    },
+    {
+      "path": "data/source_validation.jsonl",
+      "bytes": 745198,
+      "sha256": "f9584c742db849a15cb83619e9a126ac72136023cd785d101515f17edfb7c805"
+    },
+    {
+      "path": "data/splits.json",
+      "bytes": 13426,
+      "sha256": "7f930d74e31f451376b6b104edfebf9fefe5f8cee93f9cec733ccdc0324d4dec"
+    },
+    {
+      "path": "data/train.jsonl",
+      "bytes": 1626168,
+      "sha256": "24bf8fd9de268af08a1ca5a932bf0139055384795980d437cd17e0c9f28a3233"
+    },
+    {
+      "path": "data/validation.jsonl",
+      "bytes": 745198,
+      "sha256": "f9584c742db849a15cb83619e9a126ac72136023cd785d101515f17edfb7c805"
+    },
+    {
+      "path": "docs/ARCHITECTURE_OVERVIEW_EN.md",
+      "bytes": 3405,
+      "sha256": "2b33c9e95bdfeb513ee0b84f836236f3bd3b7b02f4c07aa6397394a13deae7f1"
+    },
+    {
+      "path": "docs/ARCHITECTURE_OVERVIEW_FR.md",
+      "bytes": 3892,
+      "sha256": "8d910989bd623cd3c26d22f7f52390e7005345d8fda3f28b30aea61954400458"
+    },
+    {
+      "path": "docs/EXPERIMENT_REPORT_EN.md",
+      "bytes": 4610,
+      "sha256": "c0ac04a3910af7c28fad7feeb9fff1a6313a09ad620675e0e3e9cd823b658c95"
+    },
+    {
+      "path": "docs/EXPERIMENT_REPORT_FR.md",
+      "bytes": 5142,
+      "sha256": "098131b051fc7b576489051bdf96e91a2c7dac8ce9e2a91a8a9127d0bf2b4e40"
+    },
+    {
+      "path": "docs/IMPLEMENTATION_MATRIX_EN.md",
+      "bytes": 3023,
+      "sha256": "adb0557aed1a973c5bdc03ad1ccb569fc10613553acbcaab08b9ccfc106ec62c"
+    },
+    {
+      "path": "docs/IMPLEMENTATION_MATRIX_FR.md",
+      "bytes": 3310,
+      "sha256": "a94b225b1cb69693cf50e9d0aa56ca87bafc96523a13cf2eb0a06daf89f6a00c"
+    },
+    {
+      "path": "docs/RELEASE_NOTES_FR_EN.md",
+      "bytes": 1820,
+      "sha256": "de261098b1f9d192ae94cb55de91f18848c2f3172f9445b0d5405f16c776f6ee"
+    },
+    {
+      "path": "docs/sources/Arch_1_0.tex",
+      "bytes": 327287,
+      "sha256": "053221cc47191092d61cbd0f1c48e8acf0dd6482408717c2ccc6f0755b5b7248"
+    },
+    {
+      "path": "docs/sources/Arch_2_0.tex",
+      "bytes": 119837,
+      "sha256": "05c6dfd36decef77c90656c6fd7186c20075cf637eba59ede8faa774820f76e4"
+    },
+    {
+      "path": "docs/sources/DATASET_AUDIT_FR_EN.md",
+      "bytes": 7852,
+      "sha256": "23cde5b0cb684223251e4ffdacb14db34d63165ebd0e238ef910c74aeefbfbaf"
+    },
+    {
+      "path": "docs/sources/corpus_build_audit.json",
+      "bytes": 2405,
+      "sha256": "9abc2bbe6186a8daed7f918727c8f8b04961cf2b8ee3a30b7e4fee3481a3b0ec"
+    },
+    {
+      "path": "docs/sources/prompt.txt",
+      "bytes": 29589,
+      "sha256": "3031824b884919f08b9b301882016cb0e0b90523218d1cec995d0c15e8ad8b73"
+    },
+    {
+      "path": "evaluate_holdout.bat",
+      "bytes": 221,
+      "sha256": "1a234f190b331c047a7d91418520973a1b4ffb86d4f7e44ca8ed6c219dc8f7c7"
+    },
+    {
+      "path": "logs/nucleus6_chat_audit.jsonl",
+      "bytes": 268,
+      "sha256": "b0bf63302ef07a43235cc3085f6c063bd878a62e427c3563233e4723f2ba6765"
+    },
+    {
+      "path": "reassemble_parts.bat",
+      "bytes": 360,
+      "sha256": "fd9b4f948a84a2296a430bc270d77dbabd0ee9b1a4800127f931fe772ef6ab31"
+    },
+    {
+      "path": "reports/chat_interface_smoke.json",
+      "bytes": 521,
+      "sha256": "0ed203369c97480cab0597beee9e573277ee25c3f3a0e4b272b939b7237dcfe7"
+    },
+    {
+      "path": "reports/data_integrity.json",
+      "bytes": 987,
+      "sha256": "02d314b1460c047f80a38a9099b54e9d83b3f35ab21188a55f0ed0703cab355b"
+    },
+    {
+      "path": "reports/environment.json",
+      "bytes": 244,
+      "sha256": "afa330ef1e3f7030600d28e66745d2b8212e0a912ef5d0fed7c37770f3cb7afe"
+    },
+    {
+      "path": "reports/generation_review.jsonl",
+      "bytes": 655972,
+      "sha256": "a5f9ae3d847c49bb2929e9416ccc6dddd6ed41d7eaa34c22c88d7c689bf75b16"
+    },
+    {
+      "path": "reports/generation_review.txt",
+      "bytes": 619092,
+      "sha256": "f9b6e45d407815fa9e9e713fe95ee52ca2485b62dd294766c6cb0812d9da7bb4"
+    },
+    {
+      "path": "reports/holdout_metrics.json",
+      "bytes": 683,
+      "sha256": "195558abd569db93051f60123b1a47db87a48b46fab50a3d15f2a3558c2927bd"
+    },
+    {
+      "path": "reports/train_history.json",
+      "bytes": 4029,
+      "sha256": "b2b2f597a19b90d740c724edf20e0530a745763a417cb25ae9477ba9465f37a6"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 38,
+      "sha256": "4b53b92e3dfaefc6918e97a1579b70fddf2d7ac8e57547ab3a01833f465e4499"
+    },
+    {
+      "path": "run_tests.bat",
+      "bytes": 212,
+      "sha256": "497fcadf61346f19754cce7792ece00b5c90f1d3e51f6516cb4b74a77868788d"
+    },
+    {
+      "path": "scripts/evaluate_holdout.py",
+      "bytes": 5489,
+      "sha256": "ea187d7374d6f4b58e0a6c193c6ba196f8d1f825a08e6d18b8dd9a32192696a5"
+    },
+    {
+      "path": "scripts/reassemble_release.py",
+      "bytes": 1740,
+      "sha256": "cf1021907fc8257fbf16f9047d0cbbb933e48bc1ff0c8c22dd4368d134823977"
+    },
+    {
+      "path": "scripts/split_release.py",
+      "bytes": 1514,
+      "sha256": "b90c0dfe166d6958755ddbb27607f7a0c2510f7ba50c896f8c04ed54df195dfc"
+    },
+    {
+      "path": "scripts/train.py",
+      "bytes": 6707,
+      "sha256": "c9fa95b119926ef8c8b4618437ddf0a2477c0d65b63d011f57e78ec687349cee"
+    },
+    {
+      "path": "scripts/verify_release.py",
+      "bytes": 2275,
+      "sha256": "434afd7118092d3b020fecdfca681af9edd4c9515bb4dfcd7be3487c9aa22f39"
+    },
+    {
+      "path": "setup_windows.bat",
+      "bytes": 748,
+      "sha256": "8838ab806e37452815f7ffbd4aa4d3685f904775a2051461e68fd58d0ec09e5e"
+    },
+    {
+      "path": "source_provenance.json",
+      "bytes": 1625,
+      "sha256": "aa751a3d4d3e1e65c57b06159f2fe991be000df5870dc3d607426c6046b0497f"
+    },
+    {
+      "path": "src/arch/__init__.py",
+      "bytes": 163,
+      "sha256": "c95358a59eb33c54d663edccd6832837acf89566ef8fb4502af7a4f8196e625c"
+    },
+    {
+      "path": "src/arch/cordes.py",
+      "bytes": 11979,
+      "sha256": "502fbb7e790abf7cd6a3587fd19ac8409ac542d5bdd1ec73e389028f38a49730"
+    },
+    {
+      "path": "src/arch/dtokspace.py",
+      "bytes": 4901,
+      "sha256": "3baa3ffac2faf1c1d87294d26835ea6c38cb95da112adb2627aea1c699c220ab"
+    },
+    {
+      "path": "src/arch/model.py",
+      "bytes": 4792,
+      "sha256": "9177a07cc919fa9a51fed220f7d0057da4790bcffcd76c91929382810dc1ec41"
+    },
+    {
+      "path": "src/arch/safety.py",
+      "bytes": 3765,
+      "sha256": "94526e5ccae19516dc8d409dd747851593a4e42ca41c0e19c362461803827cb7"
+    },
+    {
+      "path": "src/arch/tokenizer.py",
+      "bytes": 2193,
+      "sha256": "79ff31ca7395a5c09a87ba5ecacd13514d0542bc1ca0ac48d283491dec076745"
+    },
+    {
+      "path": "start_chat.bat",
+      "bytes": 232,
+      "sha256": "95b005df33ea706210267e6d4dc07742c97301c1b465313c7adfd6afde164a1f"
+    },
+    {
+      "path": "tests/test_core.py",
+      "bytes": 3519,
+      "sha256": "4f377dff57443ab78b8aeaa271fb82859f1b60186489b86cc7e94ff8e22a6a21"
+    },
+    {
+      "path": "train_model.bat",
+      "bytes": 264,
+      "sha256": "6925f4a53077fe936708bc1b331edd146f819cb498408179aa51e9d56cc5ccca"
+    },
+    {
+      "path": "verify_release.bat",
+      "bytes": 219,
+      "sha256": "8db496885a9415b97cdd4b969f4fe21978d1f1f30e2b6b88e135de0f29c6f7c7"
+    }
+  ],
+  "integrity_scheme": "SHA-256 per-file manifest; original source archive hashes in source_provenance.json"
+}

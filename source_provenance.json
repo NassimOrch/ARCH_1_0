@@ -1,0 +1,33 @@
+{
+  "source_archives": {
+    "corde_0.rar": {
+      "path": "user-supplied source archive",
+      "bytes": 472750892,
+      "sha256": "360a30a9062e900186b838037bbcd4c855894939e223f26bd646c872535b5d44"
+    },
+    "eSondeObs_dev.rar": {
+      "path": "user-supplied source archive",
+      "bytes": 521293307,
+      "sha256": "68cb41ebda0e3487d7a4546266450ee53c037ff170d6657450338a523f08f22f"
+    },
+    "SondeOps_model_0.zip": {
+      "path": "embedded in eSondeObs_dev.rar",
+      "bytes": 82774921,
+      "sha256": "014e0595cd006bc8a05a789290ed7dec743d2d95f5040a94f46484524a9a49be"
+    }
+  },
+  "theory_sources": {
+    "Arch_1_0.tex": "053221cc47191092d61cbd0f1c48e8acf0dd6482408717c2ccc6f0755b5b7248",
+    "Arch_2_0.tex": "05c6dfd36decef77c90656c6fd7186c20075cf637eba59ede8faa774820f76e4",
+    "prompt.txt": "3031824b884919f08b9b301882016cb0e0b90523218d1cec995d0c15e8ad8b73"
+  },
+  "data": {
+    "source_train.jsonl": "93798cde03b5805ca0cc925c69c8af1064ed05a935bbde8bb51e8eb281cbc0e3",
+    "source_validation.jsonl": "f9584c742db849a15cb83619e9a126ac72136023cd785d101515f17edfb7c805",
+    "train.jsonl": "24bf8fd9de268af08a1ca5a932bf0139055384795980d437cd17e0c9f28a3233",
+    "validation.jsonl": "f9584c742db849a15cb83619e9a126ac72136023cd785d101515f17edfb7c805",
+    "holdout_internal.jsonl": "a2fcb96581c9a39dbe302f88705f0bca6e0e41cf92d8acb140d1706ab71f2624",
+    "splits.json": "7f930d74e31f451376b6b104edfebf9fefe5f8cee93f9cec733ccdc0324d4dec"
+  },
+  "note": "The supplied 76-document OOD file is referenced in the audit but not present in the supplied archives. No reconstruction or synthetic substitute was created."
+}
